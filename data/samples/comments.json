@@ -1,0 +1,304 @@
+{
+ "items": [
+  {
+   "snippet": {
+    "videoId": "sample-video-2",
+    "totalReplyCount": 14,
+    "topLevelComment": {
+     "id": "sample-001",
+     "snippet": {
+      "authorDisplayName": "Sample reader 1",
+      "textDisplay": "Absolutely loved this book, the ending made me cry.",
+      "likeCount": 212,
+      "publishedAt": "2026-12-01T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-1",
+    "totalReplyCount": 9,
+    "topLevelComment": {
+     "id": "sample-002",
+     "snippet": {
+      "authorDisplayName": "Sample reader 2",
+      "textDisplay": "The plot was boring and I gave up halfway.",
+      "likeCount": 35,
+      "publishedAt": "2026-12-02T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-2",
+    "totalReplyCount": 2,
+    "topLevelComment": {
+     "id": "sample-003",
+     "snippet": {
+      "authorDisplayName": "Sample reader 3",
+      "textDisplay": "Which edition is shown at 3:20?",
+      "likeCount": 4,
+      "publishedAt": "2026-12-03T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-1",
+    "totalReplyCount": 3,
+    "topLevelComment": {
+     "id": "sample-004",
+     "snippet": {
+      "authorDisplayName": "Sample reader 4",
+      "textDisplay": "Best summary I have found so far &amp; very clear. <br>Thank you!",
+      "likeCount": 98,
+      "publishedAt": "2026-12-04T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-2",
+    "totalReplyCount": 7,
+    "topLevelComment": {
+     "id": "sample-005",
+     "snippet": {
+      "authorDisplayName": "Sample reader 5",
+      "textDisplay": "Read it twice. Still a masterpiece.",
+      "likeCount": 156,
+      "publishedAt": "2026-12-05T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-1",
+    "totalReplyCount": 11,
+    "topLevelComment": {
+     "id": "sample-006",
+     "snippet": {
+      "authorDisplayName": "Sample reader 6",
+      "textDisplay": "I hated the translation, it ruined the story.",
+      "likeCount": 41,
+      "publishedAt": "2026-12-06T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-2",
+    "totalReplyCount": 0,
+    "topLevelComment": {
+     "id": "sample-007",
+     "snippet": {
+      "authorDisplayName": "Sample reader 7",
+      "textDisplay": "Great video! Visit my channel for more book reviews",
+      "likeCount": 0,
+      "publishedAt": "2026-12-07T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-1",
+    "totalReplyCount": 0,
+    "topLevelComment": {
+     "id": "sample-008",
+     "snippet": {
+      "authorDisplayName": "Sample reader 8",
+      "textDisplay": "Best summary I have found so far & very clear. Thank you!",
+      "likeCount": 1,
+      "publishedAt": "2026-12-08T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-2",
+    "totalReplyCount": 1,
+    "topLevelComment": {
+     "id": "sample-009",
+     "snippet": {
+      "authorDisplayName": "Sample reader 9",
+      "textDisplay": "My teacher recommended it last year.",
+      "likeCount": 12,
+      "publishedAt": "2026-12-09T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-1",
+    "totalReplyCount": 2,
+    "topLevelComment": {
+     "id": "sample-010",
+     "snippet": {
+      "authorDisplayName": "Sample reader 10",
+      "textDisplay": "Terrible audio quality, but a wonderful book.",
+      "likeCount": 18,
+      "publishedAt": "2026-12-10T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-2",
+    "totalReplyCount": 0,
+    "topLevelComment": {
+     "id": "sample-011",
+     "snippet": {
+      "authorDisplayName": "Sample reader 11",
+      "textDisplay": "Buy followers now https://example.com/offer",
+      "likeCount": 0,
+      "publishedAt": "2026-12-11T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-1",
+    "totalReplyCount": 5,
+    "topLevelComment": {
+     "id": "sample-012",
+     "snippet": {
+      "authorDisplayName": "Sample reader 12",
+      "textDisplay": "The first chapters are slow, then it gets really good.",
+      "likeCount": 67,
+      "publishedAt": "2026-12-12T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-2",
+    "totalReplyCount": 0,
+    "topLevelComment": {
+     "id": "sample-013",
+     "snippet": {
+      "authorDisplayName": "Sample reader 13",
+      "textDisplay": "Available at the library in my town.",
+      "likeCount": 6,
+      "publishedAt": "2026-12-13T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-1",
+    "totalReplyCount": 0,
+    "topLevelComment": {
+     "id": "sample-014",
+     "snippet": {
+      "authorDisplayName": "Sample reader 14",
+      "textDisplay": "What a beautiful cover.",
+      "likeCount": 22,
+      "publishedAt": "2026-12-14T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-2",
+    "totalReplyCount": 8,
+    "topLevelComment": {
+     "id": "sample-015",
+     "snippet": {
+      "authorDisplayName": "Sample reader 15",
+      "textDisplay": "Disappointing. The author repeats the same idea in every chapter.",
+      "likeCount": 49,
+      "publishedAt": "2026-12-15T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-1",
+    "totalReplyCount": 6,
+    "topLevelComment": {
+     "id": "sample-016",
+     "snippet": {
+      "authorDisplayName": "Sample reader 16",
+      "textDisplay": "It changed how I think about work and time.",
+      "likeCount": 134,
+      "publishedAt": "2026-12-16T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-2",
+    "totalReplyCount": 0,
+    "topLevelComment": {
+     "id": "sample-017",
+     "snippet": {
+      "authorDisplayName": "Sample reader 17",
+      "textDisplay": "Chapter 4 starts at 12:05.",
+      "likeCount": 9,
+      "publishedAt": "2026-12-17T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-1",
+    "totalReplyCount": 4,
+    "topLevelComment": {
+     "id": "sample-018",
+     "snippet": {
+      "authorDisplayName": "Sample reader 18",
+      "textDisplay": "Too expensive for such a short book.",
+      "likeCount": 27,
+      "publishedAt": "2026-12-18T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-2",
+    "totalReplyCount": 0,
+    "topLevelComment": {
+     "id": "sample-019",
+     "snippet": {
+      "authorDisplayName": "Sample reader 19",
+      "textDisplay": "",
+      "likeCount": 0,
+      "publishedAt": "2026-12-19T10:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "snippet": {
+    "videoId": "sample-video-1",
+    "totalReplyCount": 1,
+    "topLevelComment": {
+     "id": "sample-020",
+     "snippet": {
+      "authorDisplayName": "Sample reader 20",
+      "textDisplay": "I am giving this to my sister for her birthday, she will love it!",
+      "likeCount": 31,
+      "publishedAt": "2026-12-20T10:00:00Z"
+     }
+    }
+   }
+  }
+ ]
+}

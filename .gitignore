@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.pytest_cache/
+# collected data stays local; only fictional samples are versioned
+data/raw/
+data/output/
+# private working notes
+_trabalho/
+.venv/
