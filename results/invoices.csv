@@ -1,0 +1,13 @@
+﻿invoice_number,supplier,issue_date,currency,items,calculated_total,printed_total,check_result,file_name
+LA/301,Livraria Atlântica,2026-10-08,EUR,5,5905.28,5905.28,ok,atlantica_1.pdf
+LA/302,Livraria Atlântica,2026-10-25,EUR,5,6156.76,6156.76,ok,atlantica_2.pdf
+LA/303,Livraria Atlântica,2026-11-11,EUR,5,3816.86,3916.86,total differs by 100.00,atlantica_3.pdf
+LA/304,Livraria Atlântica,2026-11-28,EUR,5,1475.82,1475.82,ok,atlantica_4.pdf
+H-7701,Harbour Wholesale,2026-10-11,USD,13,17888.33,17888.33,ok,harbour_1.pdf
+H-7702,Harbour Wholesale,2026-10-28,USD,13,16207.3,16207.3,ok,harbour_2.pdf
+H-7703,Harbour Wholesale,2026-11-14,USD,13,13533.48,13533.48,ok,harbour_3.pdf
+H-7704,Harbour Wholesale,2026-12-01,USD,13,13893.66,13893.66,ok,harbour_4.pdf
+NB-2011,Northfield Books Ltd,2026-10-05,GBP,6,10473.13,10473.13,ok,northfield_1.pdf
+NB-2012,Northfield Books Ltd,2026-10-22,GBP,6,11725.26,11725.26,ok,northfield_2.pdf
+NB-2013,Northfield Books Ltd,2026-11-08,GBP,6,6660.71,6660.71,ok,northfield_3.pdf
+NB-2014,Northfield Books Ltd,2026-11-25,GBP,6,4997.69,4997.69,ok,northfield_4.pdf

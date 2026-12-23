@@ -1,0 +1,97 @@
+﻿invoice_number,supplier,title,units,unit_price,discount_percent,amount,currency
+LA/301,Livraria Atlântica,The Quiet Harbour,62,4.97,0,308.14,EUR
+LA/301,Livraria Atlântica,A Short History of Paper,109,24.58,0,2679.22,EUR
+LA/301,Livraria Atlântica,Salt and Cedar,91,17.37,0,1580.67,EUR
+LA/301,Livraria Atlântica,Night Trains of Europe,31,20.77,0,643.87,EUR
+LA/301,Livraria Atlântica,The Copper Road,37,18.74,0,693.38,EUR
+LA/302,Livraria Atlântica,Maps of the Interior,61,25.6,0,1561.6,EUR
+LA/302,Livraria Atlântica,Night Trains of Europe,38,23.05,0,875.9,EUR
+LA/302,Livraria Atlântica,Small Economies,28,21.93,0,614.04,EUR
+LA/302,Livraria Atlântica,The Patient Investor,112,24.12,0,2701.44,EUR
+LA/302,Livraria Atlântica,Salt and Cedar,13,31.06,0,403.78,EUR
+LA/303,Livraria Atlântica,Small Economies,9,12.5,0,112.5,EUR
+LA/303,Livraria Atlântica,The Patient Investor,87,11.6,0,1009.2,EUR
+LA/303,Livraria Atlântica,The Last Lighthouse,10,31.05,0,310.5,EUR
+LA/303,Livraria Atlântica,A Short History of Paper,74,6.47,0,478.78,EUR
+LA/303,Livraria Atlântica,Birds of the Coast,62,30.74,0,1905.88,EUR
+LA/304,Livraria Atlântica,Kitchen Chemistry,58,5.13,0,297.54,EUR
+LA/304,Livraria Atlântica,A Short History of Paper,12,8.45,0,101.4,EUR
+LA/304,Livraria Atlântica,The Quiet Harbour,35,5.44,0,190.4,EUR
+LA/304,Livraria Atlântica,Letters from the North,44,9.53,0,419.32,EUR
+LA/304,Livraria Atlântica,A Field Guide to Silence,17,27.48,0,467.16,EUR
+H-7701,Harbour Wholesale,The Glass Orchard,8,19.6,5,148.96,USD
+H-7701,Harbour Wholesale,Birds of the Coast,51,23.38,0,1192.38,USD
+H-7701,Harbour Wholesale,Signals in the Noise,59,8.21,0,484.39,USD
+H-7701,Harbour Wholesale,A Short History of Paper,56,28.49,15,1356.12,USD
+H-7701,Harbour Wholesale,Small Economies,75,24.91,15,1588.01,USD
+H-7701,Harbour Wholesale,Maps of the Interior,116,9.26,0,1074.16,USD
+H-7701,Harbour Wholesale,Kitchen Chemistry,59,25.24,15,1265.79,USD
+H-7701,Harbour Wholesale,Letters from the North,107,29.08,10,2800.4,USD
+H-7701,Harbour Wholesale,The Clockmaker's Garden,117,24.61,10,2591.43,USD
+H-7701,Harbour Wholesale,A Field Guide to Silence,55,25.98,15,1214.56,USD
+H-7701,Harbour Wholesale,The Last Lighthouse,38,21.7,15,700.91,USD
+H-7701,Harbour Wholesale,The Copper Road,77,24.12,10,1671.52,USD
+H-7701,Harbour Wholesale,Winter Bread,70,25.71,0,1799.7,USD
+H-7702,Harbour Wholesale,Kitchen Chemistry,62,28.28,5,1665.69,USD
+H-7702,Harbour Wholesale,Winter Bread,74,7.9,5,555.37,USD
+H-7702,Harbour Wholesale,The Glass Orchard,83,12.64,10,944.21,USD
+H-7702,Harbour Wholesale,Salt and Cedar,36,9.44,15,288.86,USD
+H-7702,Harbour Wholesale,Rivers Without Names,84,6.32,5,504.34,USD
+H-7702,Harbour Wholesale,The Copper Road,101,26.88,15,2307.65,USD
+H-7702,Harbour Wholesale,Letters from the North,39,31.88,5,1181.15,USD
+H-7702,Harbour Wholesale,Understanding Clouds,101,30.52,5,2928.39,USD
+H-7702,Harbour Wholesale,A Short History of Paper,50,10.83,0,541.5,USD
+H-7702,Harbour Wholesale,The Last Lighthouse,5,17.33,15,73.65,USD
+H-7702,Harbour Wholesale,The Quiet Harbour,90,28.38,0,2554.2,USD
+H-7702,Harbour Wholesale,Maps of the Interior,78,24.65,10,1730.43,USD
+H-7702,Harbour Wholesale,Night Trains of Europe,93,10.02,0,931.86,USD
+H-7703,Harbour Wholesale,Rivers Without Names,59,26.33,5,1475.8,USD
+H-7703,Harbour Wholesale,Winter Bread,58,7.72,0,447.76,USD
+H-7703,Harbour Wholesale,The Quiet Harbour,54,16.98,15,779.38,USD
+H-7703,Harbour Wholesale,The Clockmaker's Garden,28,18.59,15,442.44,USD
+H-7703,Harbour Wholesale,A Field Guide to Silence,27,15.29,5,392.19,USD
+H-7703,Harbour Wholesale,Birds of the Coast,64,24.88,10,1433.09,USD
+H-7703,Harbour Wholesale,Kitchen Chemistry,104,21.52,10,2014.27,USD
+H-7703,Harbour Wholesale,A Short History of Paper,41,23.65,5,921.17,USD
+H-7703,Harbour Wholesale,The Patient Investor,27,17.84,10,433.51,USD
+H-7703,Harbour Wholesale,Small Economies,71,24.24,10,1548.94,USD
+H-7703,Harbour Wholesale,The Glass Orchard,61,9.41,5,545.31,USD
+H-7703,Harbour Wholesale,Understanding Clouds,72,25.99,10,1684.15,USD
+H-7703,Harbour Wholesale,Signals in the Noise,106,15.71,15,1415.47,USD
+H-7704,Harbour Wholesale,Understanding Clouds,91,9.39,10,769.04,USD
+H-7704,Harbour Wholesale,The Glass Orchard,92,19.82,0,1823.44,USD
+H-7704,Harbour Wholesale,Small Economies,115,25.03,5,2734.53,USD
+H-7704,Harbour Wholesale,The Patient Investor,92,14.8,0,1361.6,USD
+H-7704,Harbour Wholesale,Maps of the Interior,54,16.45,5,843.88,USD
+H-7704,Harbour Wholesale,Signals in the Noise,109,19.09,10,1872.73,USD
+H-7704,Harbour Wholesale,Rivers Without Names,12,22.38,0,268.56,USD
+H-7704,Harbour Wholesale,Learning to See,117,5.46,5,606.88,USD
+H-7704,Harbour Wholesale,Night Trains of Europe,41,18.03,15,628.35,USD
+H-7704,Harbour Wholesale,Salt and Cedar,42,9.51,15,339.51,USD
+H-7704,Harbour Wholesale,A Field Guide to Silence,43,21.56,15,788.02,USD
+H-7704,Harbour Wholesale,The Last Lighthouse,45,28.48,5,1217.52,USD
+H-7704,Harbour Wholesale,Letters from the North,120,5.33,0,639.6,USD
+NB-2011,Northfield Books Ltd,Salt and Cedar,33,29.11,0,960.63,GBP
+NB-2011,Northfield Books Ltd,Small Economies,84,27.29,0,2292.36,GBP
+NB-2011,Northfield Books Ltd,Signals in the Noise,58,27.95,0,1621.1,GBP
+NB-2011,Northfield Books Ltd,The Copper Road,75,24.6,0,1845.0,GBP
+NB-2011,Northfield Books Ltd,A Field Guide to Silence,101,28.52,0,2880.52,GBP
+NB-2011,Northfield Books Ltd,The Patient Investor,61,14.32,0,873.52,GBP
+NB-2012,Northfield Books Ltd,Maps of the Interior,30,15.15,0,454.5,GBP
+NB-2012,Northfield Books Ltd,The Clockmaker's Garden,93,24.38,0,2267.34,GBP
+NB-2012,Northfield Books Ltd,The Patient Investor,64,25.44,0,1628.16,GBP
+NB-2012,Northfield Books Ltd,Signals in the Noise,103,24.86,0,2560.58,GBP
+NB-2012,Northfield Books Ltd,Winter Bread,108,22.28,0,2406.24,GBP
+NB-2012,Northfield Books Ltd,Learning to See,76,31.69,0,2408.44,GBP
+NB-2013,Northfield Books Ltd,Signals in the Noise,20,24.88,0,497.6,GBP
+NB-2013,Northfield Books Ltd,Winter Bread,64,27.91,0,1786.24,GBP
+NB-2013,Northfield Books Ltd,Small Economies,84,11.49,0,965.16,GBP
+NB-2013,Northfield Books Ltd,Night Trains of Europe,24,28.71,0,689.04,GBP
+NB-2013,Northfield Books Ltd,The Patient Investor,71,12.97,0,920.87,GBP
+NB-2013,Northfield Books Ltd,Learning to See,60,30.03,0,1801.8,GBP
+NB-2014,Northfield Books Ltd,Learning to See,85,8.85,0,752.25,GBP
+NB-2014,Northfield Books Ltd,Salt and Cedar,69,17.34,0,1196.46,GBP
+NB-2014,Northfield Books Ltd,Maps of the Interior,40,28.58,0,1143.2,GBP
+NB-2014,Northfield Books Ltd,The Glass Orchard,112,7.11,0,796.32,GBP
+NB-2014,Northfield Books Ltd,A Field Guide to Silence,42,17.38,0,729.96,GBP
+NB-2014,Northfield Books Ltd,Small Economies,25,15.18,0,379.5,GBP

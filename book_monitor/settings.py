@@ -8,7 +8,7 @@ PROJECT_FOLDER = Path(__file__).resolve().parent.parent
 load_dotenv(PROJECT_FOLDER / ".env")
 
 RAW_FOLDER = PROJECT_FOLDER / "data" / "raw"
-OUTPUT_FOLDER = PROJECT_FOLDER / "data" / "output"
+OUTPUT_FOLDER = PROJECT_FOLDER / "results"
 SAMPLES_FOLDER = PROJECT_FOLDER / "data" / "samples"
 DATABASE_FILE = OUTPUT_FOLDER / "book_market.db"
 

@@ -10,6 +10,8 @@ video comments and forums. This project brings them together, and says clearly w
 
 ▶ **[Watch the video overview](docs/media/overview-video.mp4)** (1 min 34 s, narrated)
 
+🧪 **[How to test it, in one image](docs/media/how-to-test.png)**
+
 > Personal portfolio project. The price website is made for scraping practice, and the invoices and the video
 > comments in this repository are fictional.
 
@@ -66,7 +68,9 @@ pip install -r requirements.txt
 python run.py all --limit 40        # quick demo, about 2 minutes
 ```
 
-The report is saved in `data/output/book-market-report.xlsx`.
+The report is saved in `results/book-market-report.xlsx`, next to one CSV file per table. The repository already has
+the [tables of a full collection](results), except the Excel file and the ones with texts written by people, which are
+created when you run it.
 
 | To | Run |
 |---|---|
@@ -91,6 +95,7 @@ book_monitor/
   storage.py               SQLite
   delivery.py              Excel and CSV files
 data/samples/              fictional invoices and comments
+results/                   what the project delivers
 scripts/                   generator of the sample invoices
 tests/                     27 tests, none of them uses the internet
 ```
