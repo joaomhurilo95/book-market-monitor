@@ -75,7 +75,7 @@ def search_open_library(book: dict) -> list[dict]:
 def collect_book_catalog(maximum_books: int = 200) -> int:
     books = read_table("book_prices")[:maximum_books]
     if not books:
-        raise SystemExit("Collect the book prices first: python run.py prices")
+        raise SystemExit("Collect the book prices first: python app/run.py prices")
     catalog, failures = [], []
     for position, book in enumerate(books, start=1):
         try:

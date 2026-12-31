@@ -2,7 +2,7 @@
 
 Uses the official YouTube Data API. Author names are discarded as soon as the answer arrives, and
 collected comments are deleted after 30 days, as the API rules require. Without an API key, the
-fictional comments in data/samples are used, so the project always runs.
+fictional comments in input_data/samples are used, so the project always runs.
 """
 import html
 import json

@@ -2,11 +2,9 @@
 __pycache__/
 .pytest_cache/
 # collected data stays local; only fictional samples are versioned
-data/raw/
+input_data/raw/
 # the texts of comments stay local, and so do the files that contain them
-results/*.xlsx
-results/*.db
-results/*_comments.csv
-# private working notes
-_trabalho/
+output_data/*.xlsx
+output_data/*.db
+output_data/*_comments.csv
 .venv/

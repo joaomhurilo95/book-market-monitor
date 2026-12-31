@@ -1,9 +1,9 @@
-"""Creates the fictional supplier invoices in data/samples/invoices: three suppliers, three layouts.
+"""Creates the fictional supplier invoices in input_data/samples/invoices: three suppliers, three layouts.
 
 Two problems are planted on purpose: an invoice whose total does not match its items, and a scanned
 invoice (an image, with no text to extract).
 
-    python scripts/create_sample_invoices.py
+    python app/scripts/create_sample_invoices.py
 """
 import random
 import sys

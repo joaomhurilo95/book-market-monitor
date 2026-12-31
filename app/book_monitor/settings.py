@@ -4,12 +4,12 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-PROJECT_FOLDER = Path(__file__).resolve().parent.parent
+PROJECT_FOLDER = Path(__file__).resolve().parents[2]
 load_dotenv(PROJECT_FOLDER / ".env")
 
-RAW_FOLDER = PROJECT_FOLDER / "data" / "raw"
-OUTPUT_FOLDER = PROJECT_FOLDER / "results"
-SAMPLES_FOLDER = PROJECT_FOLDER / "data" / "samples"
+RAW_FOLDER = PROJECT_FOLDER / "input_data" / "raw"
+OUTPUT_FOLDER = PROJECT_FOLDER / "output_data"
+SAMPLES_FOLDER = PROJECT_FOLDER / "input_data" / "samples"
 DATABASE_FILE = OUTPUT_FOLDER / "book_market.db"
 
 BOOKSTORE_ADDRESS = "https://books.toscrape.com/catalogue/"

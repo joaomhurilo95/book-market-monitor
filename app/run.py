@@ -1,9 +1,9 @@
 """Command line of the project.
 
-    python run.py all --limit 40      quick try: 40 books, sample invoices and sample comments
-    python run.py prices              one source at a time: prices, catalog, invoices,
+    python app/run.py all --limit 40      quick try: 40 books, sample invoices and sample comments
+    python app/run.py prices              one source at a time: prices, catalog, invoices,
                                       comments (YouTube), forum (Hacker News)
-    python run.py deliver             builds the Excel file and the CSV files again
+    python app/run.py deliver             builds the Excel file and the CSV files again
 """
 import argparse
 import logging

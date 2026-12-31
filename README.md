@@ -2,6 +2,8 @@
 
 **Collects data from websites, APIs and PDF files, checks it and delivers one Excel report.**
 
+## What it is
+
 An online bookstore wants to follow a competitor's prices, complete its own catalog, stop typing supplier invoices
 by hand and know what readers are saying. The information is spread over web pages, public services, PDF files,
 video comments and forums. This project brings them together, and says clearly what could not be read and why.
@@ -15,7 +17,7 @@ video comments and forums. This project brings them together, and says clearly w
 > Personal portfolio project. The price website is made for scraping practice, and the invoices and the video
 > comments in this repository are fictional.
 
-## What it delivers
+## What it has today
 
 | Source | What is collected | Result in the demo |
 |---|---|---|
@@ -32,7 +34,9 @@ The client receives:
 
 ![The report](docs/media/report.png)
 
-## Why the numbers can be trusted
+## How it works
+
+### Why the numbers can be trusted
 
 | Problem | What the project does |
 |---|---|
@@ -45,7 +49,7 @@ The client receives:
 
 ![Three invoice layouts, one table](docs/media/pdf.png)
 
-## Collecting responsibly
+### Collecting responsibly
 
 - One request at a time, with a pause between them. Open Library's published limit is respected.
 - YouTube is read only through its **official API**. Author names are discarded on arrival, and collected comments
@@ -57,35 +61,11 @@ The client receives:
 - The tone label measures the words, not the opinion about the book: praise for a dark story can score as negative.
 - No login walls, and no collection from sites whose terms forbid it.
 
-## Try it
-
-You need Python 3.11 or newer.
-
-```bash
-python -m venv .venv
-.venv\Scripts\activate              # Windows   (Linux/macOS: source .venv/bin/activate)
-pip install -r requirements.txt
-python run.py all --limit 40        # quick demo, about 2 minutes
-```
-
-The report is saved in `results/book-market-report.xlsx`, next to one CSV file per table. The repository already has
-the [tables of a full collection](results), except the Excel file and the ones with texts written by people, which are
-created when you run it.
-
-| To | Run |
-|---|---|
-| collect all the books (about 20 minutes) | `python run.py prices` |
-| match more books with Open Library | `python run.py catalog --limit 200` |
-| read the invoices again | `python run.py invoices` |
-| read the forum discussions again | `python run.py forum` |
-| use the real YouTube API | copy `.env.example` to `.env`, add a free key and run `python run.py comments --live-comments` |
-| run the tests | `python -m pytest` |
-
-## How it is organized
+### How it is organized
 
 ```
-run.py                     command line
-book_monitor/
+app/run.py                 command line
+app/book_monitor/
   book_prices.py           website: listing pages, then one page per book
   book_catalog.py          public API and matching by title
   supplier_invoices.py     PDF: one configuration per supplier layout
@@ -94,9 +74,9 @@ book_monitor/
   web_requests.py          pauses, retries and readable errors
   storage.py               SQLite
   delivery.py              Excel and CSV files
-data/samples/              fictional invoices and comments
-results/                   what the project delivers
-scripts/                   generator of the sample invoices
+input_data/samples/        fictional invoices and comments
+output_data/               what the project delivers
+app/scripts/               generator of the sample invoices
 tests/                     27 tests, none of them uses the internet
 ```
 
@@ -104,7 +84,35 @@ A new supplier is a new entry in `SUPPLIER_LAYOUTS`, in `supplier_invoices.py`. 
 
 **Built with** Python, Requests, BeautifulSoup, pdfplumber, SQLite, openpyxl, VADER and pytest.
 
-## How this project was built
+## How to use it
+
+You need Python 3.11 or newer.
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate              # Windows   (Linux/macOS: source .venv/bin/activate)
+pip install -r app/requirements.txt
+python app/run.py all --limit 40        # quick demo, about 2 minutes
+```
+
+The report is saved in `output_data/book-market-report.xlsx`, next to one CSV file per table. The repository already has
+the [tables of a full collection](output_data), except the Excel file and the ones with texts written by people, which are
+created when you run it.
+
+| To | Run |
+|---|---|
+| collect all the books (about 20 minutes) | `python app/run.py prices` |
+| match more books with Open Library | `python app/run.py catalog --limit 200` |
+| read the invoices again | `python app/run.py invoices` |
+| read the forum discussions again | `python app/run.py forum` |
+| use the real YouTube API | copy `.env.example` to `.env`, add a free key and run `python app/run.py comments --live-comments` |
+| run the tests | `python -m pytest` |
+
+## Status
+
+Finished. Published as a portfolio project.
+
+### How this project was built
 
 Scope, choice of sources and review by João Mhurilo; implementation pair-programmed with an AI assistant (Claude)
 under that direction.
